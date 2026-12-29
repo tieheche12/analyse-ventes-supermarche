@@ -1,6 +1,8 @@
 # Analyse des ventes et des stocks d'un supermarché
 
-Projet d'analyse de données mené de bout en bout : contrôle de la qualité et nettoyage en **Python**, analyse en **SQL**, puis tableau de bord **Power BI** (en cours).
+Projet d'analyse de données mené de bout en bout : contrôle de la qualité et nettoyage en **Python**, analyse en **SQL**, puis tableau de bord **Power BI**.
+
+![Tableau de bord Power BI](tableau_de_bord.webp)
 
 ## Questions
 
@@ -56,16 +58,13 @@ Projet d'analyse de données mené de bout en bout : contrôle de la qualité et
 
 - `analyse_ventes_supermarche.ipynb` : nettoyage et analyse commentés
 - `requetes.sql` : les cinq requêtes SQL
+- `tableau_de_bord.webp` : capture du tableau de bord Power BI
 
 ## Reproduire l'analyse
 
 1. Télécharger le fichier CSV depuis Kaggle.
 2. Ouvrir le notebook dans Google Colab.
 3. Exécuter toutes les cellules et importer le CSV lorsque Colab le demande.
-
-## Prochaine étape
-
-- [ ] Tableau de bord Power BI
 
 ## Autrice
 
